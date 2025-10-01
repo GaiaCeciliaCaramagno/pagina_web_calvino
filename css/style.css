@@ -1,0 +1,683 @@
+*{
+    box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+scroll-padding: 80px;
+}
+
+body {
+    margin: 0;
+    font-family: 'Cormorant Garamond', serif;
+    background-color:#fff;
+}
+
+h1, h2, h3, h4, h5, h6, p, ul {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+max-width: 100%;
+display: block;
+}
+
+.contenitore {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #d9d9d9;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    text-transform: uppercase;
+    align-items: center;
+    width: 100%;
+    border-bottom: 2px solid black;
+}
+
+
+header p a {
+    text-transform: capitalize;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 800 !important;
+    font-size: 22px;
+}
+
+
+
+
+nav a {
+    text-transform: capitalize; 
+    font-family: "Akshar", sans-serif;
+    font-size: 20px !important;
+}
+
+
+header nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 28px;
+}
+
+header p {
+    margin-left: 50px;
+}
+
+
+header a {
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+
+.rettangolo1 {
+    position: absolute;
+    background-color: #d9d9d9; 
+    top: 310px;  
+    left: 0%;  
+    width: 80%; 
+    height: 300px; 
+    z-index: 1;  
+}
+
+.rettangolo2 {
+    position: absolute;
+    background-color: transparent; 
+    border: 5px solid black;  
+    top: 270px; 
+    left: 15%;  
+    width: 50%; 
+    height: 380px; 
+    z-index: 0;  
+}
+
+
+.rettangolo3 {
+    position: absolute;
+    background-color: transparent; 
+    border: 5px solid black;  
+    top: 350px; 
+    left: 70%;   
+    width: 20%;  
+    height: 200px;  
+    z-index: 0; 
+}
+
+h1 {
+    font-size: 65px;
+}
+
+h2{
+    font-size: 35px;
+}
+
+h3{
+    font-size: 25px;
+    margin-top: 25px;
+}
+
+
+.titolo1 {
+    position: absolute;
+    left: 10%;
+    top: 350px;
+    max-width: 40%;
+    z-index: 2;  
+    font-family: 'Akshar', sans-serif; 
+}
+
+
+
+.titolo1 h1 {
+    font-family: 'Akshar', sans-serif; 
+    font-weight: 600;  
+}
+
+
+.titolo1 h3 {
+    font-family: 'Alegreya', serif; 
+    font-style: italic;  
+    margin-top: 2% ;
+}
+
+
+.titolo1 h2 {
+    font-family: 'Akshar', sans-serif;  
+    font-weight: 600;
+}
+
+ 
+
+
+
+.immagine1 {
+    position: absolute;
+    right: 22%; 
+    top: 180px;
+    width: 24%;
+    z-index: 3; 
+}
+
+.immagine2 {
+    position: absolute;
+    right: 17%; 
+    top: 225px;
+    width: 19%;
+    z-index: 2; 
+}
+
+.immagine3 {
+    position: absolute;
+    right: 12%; 
+    top: 260px;
+    width: 16%;
+    z-index: 1; 
+}
+
+
+
+
+.linea-grigia {
+    position: absolute;
+    top: 830px; 
+    right: 5%; 
+    width: 1500px;
+    height: 10px; 
+    background-color: #d9d9d9; 
+    z-index: -1; 
+}
+
+
+.rettangologrigio {
+    position: absolute;
+    top: 760px; 
+    right: 0px; 
+    width: 2%; 
+    height: 10%; 
+    background-color: #d9d9d9; 
+    z-index: -1; 
+}
+
+
+
+
+.titoloeparagrafo1 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 80%;
+    margin: 0 auto;
+    margin-top: 870px;
+    margin-left: 420px;
+}
+
+.immagine4 {
+    width: 33%;
+    margin-left: -210px; 
+    margin-top: -496px; 
+}
+
+.titoloparagrafo1 {
+    text-align: left;
+    width: 100%;
+    margin-bottom: 20px;
+    margin-left: 420px;
+    margin-top: 20px;
+}
+
+
+
+.paragrafo1 {
+    text-align: left;
+    width: 44%; 
+    margin-left: 420px;
+    margin-right: 300px; 
+    margin-top: 10px;
+    line-height: 1.4; 
+}
+
+
+.rettangolo_paragrafo1 {
+    position: absolute;  
+    background-color: transparent;  
+    border: 5px solid black;  
+    z-index: -1;  
+    width: 340px;
+    height: 640px;
+    left: 170px;
+    top: 925px;   
+}
+
+
+
+
+.titoloparagrafo1 h4 {
+    font-family: 'Akshar', sans-serif;  
+    font-weight: 700; 
+    font-size: 30px;
+
+}
+
+.paragrafo1 p {
+    
+        font-family: 'Akshar', sans-serif ;
+        font-size: 22px;
+        font-weight: 400px ;
+    
+}
+
+
+
+body, html {
+    overflow-x: hidden;
+}
+
+
+.linea-grigia1 {
+    position: absolute;
+    top: 1655px; 
+    left: 5%;
+    width: 1500px; 
+    height: 10px;
+    background-color: #d9d9d9;
+    z-index: 2; 
+}
+
+
+
+.rettangologrigio1 {
+    position: absolute;
+    top: 1655px; 
+    left: 0px; 
+    width: 2%; 
+    height: 10%; 
+    background-color: #d9d9d9; 
+    z-index: -1; 
+}
+
+
+
+
+
+.sfondo-grigio {
+    position: absolute;
+    top: 1700px; 
+    width: 1600px; 
+    height: 742px;
+    background-color: #d9d9d9;
+    z-index: -2; 
+}
+
+
+.titoloeparagrafo2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 80%;
+    margin: 0 auto;
+    margin-top: 280px;
+    margin-left: -230px;
+}
+
+.immagine5 {
+    width: 29%;
+    margin-left: 1170px; 
+    margin-top: -500px; 
+}
+
+.titoloparagrafo2 {
+    text-align: left;
+    width: 100%;
+    margin-bottom: 20px;
+    margin-left: 420px;
+    margin-top: 20px;
+}
+
+
+
+.paragrafo2 {
+    text-align: left;
+    width: 37%; 
+    margin-left: 420px;
+    margin-right: 300px; 
+    margin-top: 10px;
+    line-height: 1.4; 
+}
+
+
+.rettangolo_paragrafo2 {
+    position: absolute; 
+    background-color: transparent;  
+    border: 5px solid black;  
+    z-index: -1;  
+    width: 340px;
+    height: 640px;
+    right: 170px;
+    top: 1750px;   
+}
+
+
+
+
+.titoloparagrafo2 h4 {
+    font-family: 'Akshar', sans-serif;  
+    font-weight: 700;  
+    font-size: 30px;
+
+}
+
+.paragrafo2 p {
+    
+        font-family: 'Akshar', sans-serif ;
+        font-size: 22px;
+        font-weight: 400px ;
+    
+}
+
+
+.linea-grigia2 {
+    position: absolute;
+    top: 2480px; 
+    right: 5%;
+    width: 1500px; 
+    height: 10px;
+    background-color: #d9d9d9;
+    z-index: 2; 
+}
+
+
+.rettangologrigio2 {
+    position: absolute;
+    top: 2410px;
+    right: 0px; 
+    width: 2%; 
+    height: 10%; 
+    background-color: #d9d9d9; 
+    z-index: -1; 
+}
+
+
+
+h5 {
+    text-align: center;    
+    font-family: 'Akshar', sans-serif ;
+    font-size: 30px;
+    font-weight: 700px ;
+    margin-top: 220px;
+}
+
+.rettangoliparagrafo3 {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    width: 100%; 
+    margin: 60px auto;
+    gap: 240px;
+}
+
+.rettangolo4, .rettangolo5, .rettangolo6 {
+    width: 14%; 
+    height: 400px; 
+    background-color: transparent;
+    border: 5px solid black;
+}
+
+
+.rettangolo5 {
+    transform: translateX(-20px); 
+}
+
+.rettangolo6 {
+    transform: translateX(-40px); 
+}
+
+
+
+.copertineiconiche {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    position: absolute;
+    top: 2710px; 
+    gap: 30px; 
+}
+
+
+.copertineiconiche img[src="img/copertina1.jpg"] {
+    width: 216px; 
+    position: relative; 
+    left: -168px; 
+}
+
+.copertineiconiche img[src="img/copertina2.jpg"] {
+    width: 216px;
+    position: relative;
+    left: 20px; 
+}
+
+.copertineiconiche img[src="img/copertina3.jpg"] {
+    width: 216px;
+    position: relative;
+    left: 208px; 
+}
+
+
+.didascalie {
+    width: 70%;
+    position: absolute;
+    top: 3080px; 
+    left: 200px;
+    line-height: 1.4;
+    font-family: 'Akshar', sans-serif;  
+    font-size: 17px;
+}
+
+.p1 {
+    position: absolute;
+    top: 20px; 
+    left: 0px; 
+    width: 200px; 
+    text-align: left; 
+}
+
+.p2 {
+    position: absolute;
+    top: 20px; 
+    left: 435px; 
+    width: 230px;
+    text-align: left;
+}
+
+.p3 {
+    position: absolute;
+    top: 20px; 
+    left: 870px; 
+    width: 220px;
+    text-align: left;
+}
+
+
+.linea-grigia3 {
+    position: absolute;
+    top: 3300px; 
+    left: 5%;
+    width: 1500px; 
+    height: 10px;
+    background-color: #d9d9d9;
+    z-index: 3; 
+}
+
+
+.rettangologrigio3 {
+    position: absolute;
+    top: 3300px; 
+    left: 0px; 
+    width: 2%; 
+    height: 10%; 
+    background-color: #d9d9d9; 
+    z-index: -1; 
+}
+
+
+
+
+.sfondo-grigio1 {
+    position: absolute;
+    top: 3350px; 
+    width: 1700px; 
+    height: 910px;
+    background-color: #d9d9d9;
+    z-index: -2; 
+}
+
+
+.immaginefinale {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    height: 100vh; 
+}
+
+.immaginefinale img[src="img/copertine_calvino_jack_smyth.png"] {
+    max-width: 100%; 
+    height: auto;
+    margin-top: 490px;
+    width: 100%;
+}
+
+
+
+.rettangolo7 {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    width: 80%;
+    height: 400px;
+    background-color: rgb(255, 255, 255); 
+    border: 5px solid black;
+    
+    position: absolute; 
+    margin-top: 220%;
+    top: 50%; 
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    
+    z-index: 2; 
+}
+
+
+.rettangolo8 {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    width: 70%;
+    height: 200px;
+    background-color: #d9d9d9 ; 
+    border: 5px solid black;
+    
+    position: absolute; 
+    margin-top: 232%;
+    top: 50%; 
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    
+    z-index: 2; 
+}
+
+
+
+h6{
+        position: absolute;
+        margin-top: -340px; 
+        left: 50%;
+        transform: translateX(-50%); 
+        font-size: 130px; 
+        color: black; 
+        z-index: 3;
+        font-family: 'Akshar', sans-serif;  
+        font-weight: 700;    
+}
+
+.citazione {
+    position: absolute;
+    font-family: 'Akshar', sans-serif;  
+    font-size: 36px; 
+    color: #000000; 
+    text-align: center; 
+    font-weight: 600;    
+    z-index: 3;
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+    margin-left: 20%;
+    margin-top: -5%;
+}
+
+
+footer {
+    width: 100%;
+    background-color: white;
+    border-top: 2px solid black;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    margin-top: 280px;
+}
+
+
+.icone.social {
+    display: flex; 
+    gap: 10px; 
+    margin-left: 6%;
+    
+}
+
+
+
+.icone.social img[src="icons8-facebook-512.png"] {
+    content: url("../icons8-facebook-512.png");
+}
+
+.icone.social img[src="icons8-instagram-512.png"] {
+    content: url("../icons8-instagram-512.png");
+}
+
+.icone.social img {
+    width: 30px;
+    height: auto;
+}
+
+
+footer p {
+    flex: 1; 
+    justify-content: center; 
+    align-items: center; 
+    text-align: center;
+    font-weight: 500;
+    font-size: 17px;
+    font-family: 'Akshar', sans-serif;  
+
+  
+}
+
+nav {
+    margin-right: 6%; 
+    
+}
+
+nav a {
+    color: black; 
+    text-decoration: none; 
+    font-size: 17px;
+    font-weight: 500;
+    font-family: 'Akshar', sans-serif;  
+
+}
